@@ -26,4 +26,3 @@ layer freezing and domain adaptation.
 
 ## How to Run Locally
 pip install streamlit numpy plotly pandas
-streamlit run app.py
